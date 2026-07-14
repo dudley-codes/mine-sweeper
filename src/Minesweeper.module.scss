@@ -1,0 +1,50 @@
+.box {
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.hidden {
+background-color: #D3D3D3;
+border: grey 3px solid;
+}
+
+.revealed {
+    border:  grey 3px solid;
+    background-color: grey;
+}
+
+.flag {
+    background-color: red;
+    border: red 3px solid;
+}
+
+.map {
+    display: flex;
+    // border: red solid 1px;
+}
+
+.hasMine {
+    border: red solid 3px;
+
+}
+
+.scoreBoard {
+    display: flex;
+    font-size: 60px;
+    color: red;
+}
+
+.difficulty {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
